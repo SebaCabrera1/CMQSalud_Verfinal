@@ -1,0 +1,6 @@
+[
+  { "id": 1, "funcionario": "Javier Muñoz", "tipo": "Permiso administrativo", "fecha": "18/09/2026", "estado": "Pendiente" },
+  { "id": 2, "funcionario": "Paula Rojas",  "tipo": "Certificado médico",     "fecha": "19/09/2026", "estado": "Pendiente" },
+  { "id": 3, "funcionario": "Ignacio Vera", "tipo": "Curso capacitación",     "fecha": "20/09/2026", "estado": "pendiente" },
+  { "id": 4, "funcionario": "Carla Soto",   "tipo": "Permiso administrativo", "fecha": "21/09/2026", "estado": "Aprobada" }
+]
